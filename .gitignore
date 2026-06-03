@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+
+# Never commit personal journal data, even if a copy lands in the repo by accident.
+.journal/
+entries/
+corrections.md
+# Stray dated entry files that land outside an entries/ folder.
+[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]-*.md
+# The CLI's config file at the brain root (paths, not content), root-anchored.
+/config.json
